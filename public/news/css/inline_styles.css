@@ -1,0 +1,3 @@
+.wf-force-outline-none[tabindex="-1"]:focus{outline:none;}
+
+html.w-mod-js:not(.w-mod-ix3) :is(.h2._01, .contact-info.for-button, .bg-change, .inner-title, .top-text.for-inr, .navigation-text-main.contact-text, .social-content.for-footer.no-top, .contact-image) {visibility: hidden !important;}

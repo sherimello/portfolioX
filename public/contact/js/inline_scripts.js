@@ -5,46 +5,30 @@ WebFont.load({  google: {    families: ["Inter:300,400,500,600,700"]  }});
 
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Mōno™ Studio by Flowmance",
-  "url": "/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://cdn.prod.website-files.com/6985e0b80cd6611da631e928/6985e0b80cd6611da631ebfe_logo-1.webp"
-  },
-  "description": "We design and build digital experiences through strategy, branding, and technology.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Roc Boronat 112, Floor 3 - Door 2",
-    "addressLocality": "Barcelona",
-    "postalCode": "08018",
-    "addressCountry": "ES"
-  },
-  "email": "contact@monostudio.io",
-  "telephone": "+1-930-046-720",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "email": "info@monostudio.io",
-    "contactType": "customer service"
-  },
-  "areaServed": "Worldwide"
-}
-
-
-{
-  "items": [
-    {
-      "url": "https://www.youtube.com/watch?v=677IU_NErto",
-      "originalUrl": "https://www.youtube.com/watch?v=677IU_NErto",
-      "width": 940,
-      "height": 528,
-      "thumbnailUrl": "https://i.ytimg.com/vi/677IU_NErto/hqdefault.jpg",
-      "html": "<iframe class=\"embedly-embed\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2F677IU_NErto%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D677IU_NErto&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2F677IU_NErto%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube\" width=\"940\" height=\"528\" scrolling=\"no\" title=\"YouTube embed\" frameborder=\"0\" allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture;\" allowfullscreen=\"true\"></iframe>",
-      "type": "video"
+  "@type": "ContactPage",
+  "name": "Let's Connect",
+  "url": "/contact/contact-1",
+  "inLanguage": "en",
+  "description": "Contact Mōno™ Studio to collaborate on crafting visuals and shaping stories.",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Mōno™ Studio",
+    "url": "/",
+    "email": [
+      "contact@monostudio.io",
+      "info@monostudio.io"
+    ],
+    "telephone": "(+1) 930 046 720",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Roc Boronat 112, Floor 3 - Door 2",
+      "addressLocality": "Barcelona",
+      "postalCode": "08018",
+      "addressCountry": "ES"
     }
-  ],
-  "group": ""
+  }
 }
+
 
 
 // Initialize Lenis

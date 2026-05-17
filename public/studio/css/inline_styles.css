@@ -1,0 +1,3 @@
+.wf-force-outline-none[tabindex="-1"]:focus{outline:none;}
+
+html.w-mod-js:not(.w-mod-ix3) :is(.h2._01, .contact-info.for-button, .bg-change, .menu-wrapper, .sutdio-animation, .h2.for-abt.d01, .top-text.for-abt.t01, .image-about._01, .h2.for-abt.d02, .top-text.for-abt.t02, .image-about._02, .h2.for-abt.d03, .top-text.for-abt.t03, .image-about._03, .h2.for-abt.d04, .top-text.for-abt.t04, .image-about._04, .inner-title, .top-text.for-inr, .navigation-text-main.contact-text, .social-content.for-footer.no-top, .contact-image) {visibility: hidden !important;}
